@@ -1,0 +1,106 @@
+{
+  "users": {
+    "user_001": {
+      "user_id": "user_001",
+      "created_at": "2025-12-01T22:32:03.832904",
+      "goals": {
+        "calorie_goal": 2000,
+        "water_goal": 8,
+        "exercise_goal": 30,
+        "weight_goal": null,
+        "sleep_goal": 8
+      },
+      "daily_logs": {
+        "2025-12-01": {
+          "date": "2025-12-01",
+          "summary": "Thanks for checking in. Wellness is a journey with ups and downs - every step forward counts. \ud83d\udcaa",
+          "mood_score": 5,
+          "energy_level": 7,
+          "nutrition": {
+            "calorie_estimate": 500,
+            "meal_quality": "average",
+            "foods_identified": [],
+            "recommendations": [
+              "Consider adding a nutritious snack between meals",
+              "Great job including variety! Try adding more colorful vegetables",
+              "Aim for 8 glasses of water today"
+            ]
+          },
+          "exercise": {
+            "exercises_identified": [],
+            "minutes_estimate": 0,
+            "intensity": "sedentary",
+            "calories_burned": 0,
+            "recommendations": [
+              "Start with a 10-minute walk today",
+              "Try a 5-minute stretching routine",
+              "Set a reminder to move every hour"
+            ]
+          },
+          "overall_recommendations": [
+            {
+              "type": "wellness",
+              "text": "Stay hydrated - aim for 8 glasses of water"
+            },
+            {
+              "type": "wellness",
+              "text": "Take regular screen breaks to rest your eyes"
+            },
+            {
+              "type": "wellness",
+              "text": "Reach out to a friend or loved one for connection"
+            },
+            {
+              "type": "nutrition",
+              "text": "Consider adding a nutritious snack between meals"
+            },
+            {
+              "type": "nutrition",
+              "text": "Great job including variety! Try adding more colorful vegetables"
+            }
+          ],
+          "motivational_message": "You're doing well! Keep up the good work! \ud83d\udcaa"
+        }
+      },
+      "achievements": [
+        {
+          "name": "daily_exercise",
+          "description": "Completed 30+ minutes of exercise",
+          "earned_date": "2025-12-01"
+        },
+        {
+          "name": "daily_exercise",
+          "description": "Completed 30+ minutes of exercise",
+          "earned_date": "2025-12-01"
+        },
+        {
+          "name": "daily_exercise",
+          "description": "Completed 30+ minutes of exercise",
+          "earned_date": "2025-12-01"
+        },
+        {
+          "name": "daily_exercise",
+          "description": "Completed 30+ minutes of exercise",
+          "earned_date": "2025-12-01"
+        },
+        {
+          "name": "healthy_eating",
+          "description": "Made healthy food choices",
+          "earned_date": "2025-12-01",
+          "icon": "\ud83c\udf4e"
+        },
+        {
+          "name": "hydration_champ",
+          "description": "Focused on staying hydrated",
+          "earned_date": "2025-12-01",
+          "icon": "\ud83d\udca7"
+        }
+      ],
+      "preferences": {
+        "dietary_restrictions": [],
+        "favorite_foods": [],
+        "exercise_preferences": []
+      }
+    }
+  }
+}

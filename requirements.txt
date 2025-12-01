@@ -1,0 +1,7 @@
+# requirements.txt
+google-generativeai>=0.8.4
+python-dotenv>=1.0.0
+google-cloud-aiplatform>=1.55.0
+requests>=2.31.0
+pandas>=2.0.0
+numpy>=1.24.0
